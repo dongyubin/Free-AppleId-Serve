@@ -3,14 +3,14 @@
 
 [国内可访问版本，内容与本页面一致，有需要的可以收藏到书签里](https://help.wwkejishe.top/free-shadowrocket)
 
-更新日期：**2026年11月20日**
+更新日期：**2026年12月3日**
 
 ## 小火箭共享账号网站：免费 Shadowrocket 共享 Apple ID，打开即取
 
-**号池在站内实时出，本页不缓存账号。** 打开 [ios.wwkejishe.top](https://ios.wwkejishe.top/) 就能看到当前可用数量与最近检测时间，按地区筛选后直接复制美区 Apple ID 和密码，在 App Store 登录即可下载 Shadowrocket（小火箭）——不用注册，也不用等本页更新。
+ [ios.wwkejishe.top](https://ios.wwkejishe.top/) 就能看到当前可用数量与最近检测时间，按地区筛选后直接复制美区 Apple ID 和密码，在 App Store 登录即可下载 Shadowrocket（小火箭）。
 
 - **免费领号**：[小火箭共享账号 / 免费小火箭共享 ID](https://ios.wwkejishe.top/)——shadowrocket 共享账号每 30 分钟自动检测，失效即换，美区为主、多地区可筛
-- **要稳定就买成品号**：[美区 Apple ID 成品独享账号](https://shop.wwkejishe.top/buy/6)——一人一号，可改密码与密保，永久使用（付费共享号近期不稳定，已下架）
+- **要稳定就买成品号**：[美区 Apple ID Shadowrocket小火箭成品号美国区成品独享账号](https://shop.wwkejishe.top/buy/6)——一人一号，可改密码与密保，永久使用（**共享号近期不稳定**，已下架）
 - **账号必须配节点才能上网**：[免费机场](#免费机场)（白嫖 60GB/月）或 [付费机场推荐](#付费机场推荐)；下载与登录步骤见 [小火箭账号获取](#小火箭账号获取)
 
 ## 活动通知
@@ -70,7 +70,7 @@ TG群：[wwkjs888](https://t.me/wwkjs888)（进群不定期更新免费订阅节
 
 - [2026年电信移动联通官方大流量卡推荐, 不限速，超低价，快递包邮](https://www.wangdu.site/fuliyouhui/2112.html)
 
-- [dongyubin/IPTV](https://github.com/dongyubin/IPTV): 2026年8月更新📺IPTV电视直播源、APTV电视直播源、IPTV直播软件、超全中国+台港澳+海外IPTV直播源M3U、TV观看工具，iptv最新可用直播源iptv4/iptv6
+- [dongyubin/IPTV](https://github.com/dongyubin/IPTV): 2026年12月更新📺IPTV电视直播源、APTV电视直播源、IPTV直播软件、超全中国+台港澳+海外IPTV直播源M3U、TV观看工具，iptv最新可用直播源iptv4/iptv6
 
 ## 友情赞助
 
@@ -586,7 +586,7 @@ PS：**不保证都可用/多切换试试**，可以使用 [在线订阅转换�
 
 ### 免费机场
 
-- [宝可梦](https://love.p6m6.com/#/register?code=OD5C6b6T)：白嫖 60GB/月，入门套餐 ￥7.9，11月白嫖码：`咕咕`
+- [宝可梦](https://love.p6m6.com/#/register?code=OD5C6b6T)：白嫖 60GB/月，入门套餐 ￥9.9，12月白嫖码：`幸福蛋`
 
 ### 免费clash订阅链接
 
