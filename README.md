@@ -7,9 +7,7 @@
 
 ## 小火箭共享账号网站：免费 Shadowrocket 共享 Apple ID，打开即取
 
- [ios.wwkejishe.top](https://ios.wwkejishe.top/) 就能看到当前可用数量与最近检测时间，按地区筛选后直接复制美区 Apple ID 和密码，在 App Store 登录即可下载 Shadowrocket（小火箭）。
-
-- **免费领号**：[小火箭共享账号 / 免费小火箭共享 ID](https://ios.wwkejishe.top/)——shadowrocket 共享账号每 30 分钟自动检测，失效即换，美区为主、多地区可筛
+- [小火箭共享账号 / 免费小火箭共享 ID](https://ios.wwkejishe.top/)——shadowrocket 共享账号每 30 分钟自动检测，失效即换，美区为主、多地区可筛，按地区筛选后直接复制美区 Apple ID 和密码，在 App Store 登录即可下载 Shadowrocket（小火箭）。
 - **要稳定就买成品号**：[美区 Apple ID Shadowrocket小火箭成品号美国区成品独享账号](https://shop.wwkejishe.top/buy/6)——一人一号，可改密码与密保，永久使用（**共享号近期不稳定**，已下架）
 - **账号必须配节点才能上网**：[免费机场](#免费机场)（白嫖 60GB/月）或 [付费机场推荐](#付费机场推荐)；下载与登录步骤见 [小火箭账号获取](#小火箭账号获取)
 
