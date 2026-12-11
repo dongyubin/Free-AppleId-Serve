@@ -1012,7 +1012,7 @@ Cloudflare WARP 是一种由Cloudflare推出的网络加速和安全服务，旨
 
 ## 其他教程
 
-- [使用不限流量的cloudflare VPN并且自选IP](https://duangks.com/archives/124/)：需要富强
+- ~~使用不限流量的cloudflare VPN并且自选IP：需要富强~~
 - [WARP-Clash-API👍](https://github.com/vvbbnn00/WARP-Clash-API)：该项目可以让你通过订阅的方式使用 Cloudflare WARP+，自动获取流量
 - [使用Github Action搭建全自动永久免费获取机场节点/订阅](https://linux.do/t/topic/96234)
 
