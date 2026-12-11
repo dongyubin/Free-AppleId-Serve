@@ -469,7 +469,6 @@ Shadowrocket（俗称"小火箭"）是iOS平台上最受欢迎的 shadowrocket �
 | [塔台](https://apps.apple.com/us/app/%E5%A1%94%E5%8F%B0/id6797458927?l=zh-Hans-CN)（[github地址](https://github.com/pengchujin/tower)）：收费（$1.99），美区，一款原生 SwiftUI iOS App，用来在设备本地管理机场订阅和自有节点，选择本机规则或手动下载 Self-Configuration，并生成 Surge、Stash/Clash、Shadowrocket、Loon、Quantumult X、Hiddify 和 Egern 配置。 |               iOS                |     2026     |
 |    [OneClick](https://github.com/oneclickearth/oneclick)     |            安卓、iOS             |     2022     |
 | [Wrap+](https://1.1.1.1/)：Cloudflare 公司开发的，[教程：Warp+ 24PB 无限流量密钥](#cloudflare-warp客户端使用教程) | Windows、MacOS、Linux、安卓、iOS |     2023     |
-| ~~[Choc on the App Store](https://apps.apple.com/us/app/choc/id1582542227)：收费（$2.99），美区~~ |               iOS                |     2022     |
 
 ### Clash系列
 
@@ -485,15 +484,15 @@ Clash 是一款开源的跨平台代理工具，主要用于帮助用户科学�
 | [GUI.for.Clash](https://github.com/GUI-for-Cores/GUI.for.Clash)（[安装指南](https://gui-for-cores.github.io/zh/guide/01-install)） |                    Windows、MacOS、Linux                     |     2026     |
 | [mihomo-party](https://github.com/pompurin404/mihomo-party?tab=readme-ov-file) |                    Windows、MacOS、Linux                     |     2024     |
 | [ClashX Pro👍🏻](https://install.appcenter.ms/users/clashx/apps/clashx-pro/distribution_groups/public) |                            MacOS                             |     2023     |
-| [Clash](https://github.com/Fndroid/clash_for_windows_pkg)(已删库：20231103)、[Clash汉化包](https://github.com/BoyceLig/Clash_Chinese_Patch/releases)、[备份版本：0.20.39](https://app.nloli.xyz/static/Clash.for.Windows.Setup.0.20.39.exe)、[备份](https://archive.org/details/clash_for_windows_pkg)、[clash for windows 中文汉化备份](https://github.com/clash-hub/clash_for_windows_chinese/releases)、[clash_for_windows_pkg](https://github.com/lantongxue/clash_for_windows_pkg/releases) |                           Windows                            |     2022     |
+| Clash（已删库：20231103）、[Clash汉化包](https://github.com/BoyceLig/Clash_Chinese_Patch/releases)、[备份版本：0.20.39](https://app.nloli.xyz/static/Clash.for.Windows.Setup.0.20.39.exe)、[备份](https://archive.org/details/clash_for_windows_pkg)、[clash for windows 中文汉化备份](https://github.com/clash-hub/clash_for_windows_chinese/releases)、[clash_for_windows_pkg](https://github.com/lantongxue/clash_for_windows_pkg/releases) |                           Windows                            |     2022     |
 | [clash-verge](https://github.com/zzzgydi/clash-verge)（clash暂时替代品【老版已停更】）、 |                    Windows、MacOS、Linux                     |     2023     |
 |          [clashN](https://github.com/2dust/clashN)           |                             Win                              |     2023     |
-| [Fclash](https://github.com/Fclash/Fclash)（20231102只读，没有Release安装包） |                   Windows、MacOS、Android                    |     2023     |
+| Fclash（20231102只读，没有Release安装包） |                   Windows、MacOS、Android                    |     2023     |
 | [Clash Nyanpasu](https://github.com/keiko233/clash-nyanpasu) |                    Windows、MacOS、Linux                     |     2023     |
 | [clash-for-flutter](https://github.com/mapleafgo/clash-for-flutter) |                    Windows、MacOS、Linux                     |     2023     |
-|       [Clashy](https://github.com/SpongeNobody/Clashy)       |                    Windows、MacOS、Ubuntu                    |     2022     |
-|     [ClashPro](https://github.com/ClashForIOS/ClashPro)      |                     Windows、MacOS、iOS                      |     2023     |
-|       [clashX](https://github.com/yichengchen/clashX)        |                            MacOS                             |     2022     |
+|       Clashy（仓库已失效）       |                    Windows、MacOS、Ubuntu                    |     2022     |
+|     ClashPro（仓库已失效）      |                     Windows、MacOS、iOS                      |     2023     |
+|       clashX（仓库已失效）        |                            MacOS                             |     2022     |
 | [ClashDotNetFramework](https://github.com/ClashDotNetFramework/experimental-clash) |                        Windows、Linux                        |     2021     |
 
 - [clash-rules](https://github.com/Loyalsoldier/clash-rules?tab=readme-ov-file)：🦄️ 🎃 👻 Clash Premium 规则集(RULE-SET)，兼容 ClashX Pro、Clash for Windows 等基于 Clash Premium 内核的客户端。
@@ -505,7 +504,7 @@ Clash 是一款开源的跨平台代理工具，主要用于帮助用户科学�
 |          [V2RayN](https://github.com/2dust/v2rayN)           |        Windows        |     2024     |
 |         [V2RayW](https://github.com/Cenmrev/V2RayW)          |        Windows        |     2019     |
 |         [v2rayNG](https://github.com/2dust/v2rayNG)          |        Android        |     2022     |
-| [V2Ray-Desktop](https://github.com/Dr-Incognito/V2Ray-Desktop) | Windows、MacOS、Linux |     2022     |
+| V2Ray-Desktop（仓库已失效） | Windows、MacOS、Linux |     2022     |
 |          [V2rayU](https://github.com/yanue/V2rayU)           |         MacOS         |     2021     |
 
 ### SS系列（shadowsocks）
@@ -536,22 +535,22 @@ Clash 是一款开源的跨平台代理工具，主要用于帮助用户科学�
 |  [FlClash](https://github.com/chen08209/FlClash/tree/main)   |                Windows、MacOS、Linux、Android                | ✅       | ✅     | ✅     |      |           | ✅       |        |     2024     |
 | [mihomo-party](https://github.com/pompurin404/mihomo-party?tab=readme-ov-file) |                    Windows、MacOS、Linux                     | ✅       | ✅     | ✅     |      |           |         |        |     2024     |
 | [ClashX Pro👍🏻](https://install.appcenter.ms/users/clashx/apps/clashx-pro/distribution_groups/public) |                            MacOS                             |         | ✅     |       |      |           |         |        |     2023     |
-| [Clash](https://github.com/Fndroid/clash_for_windows_pkg)(已删库：20231103)、[Clash汉化包](https://github.com/BoyceLig/Clash_Chinese_Patch/releases)、[备份版本：0.20.39](https://app.nloli.xyz/static/Clash.for.Windows.Setup.0.20.39.exe)、[备份](https://archive.org/details/clash_for_windows_pkg) |                           Windows                            | ✅       |       |       |      |           |         |        |     2022     |
+| Clash（已删库：20231103）、[Clash汉化包](https://github.com/BoyceLig/Clash_Chinese_Patch/releases)、[备份版本：0.20.39](https://app.nloli.xyz/static/Clash.for.Windows.Setup.0.20.39.exe)、[备份](https://archive.org/details/clash_for_windows_pkg) |                           Windows                            | ✅       |       |       |      |           |         |        |     2022     |
 | [clash-verge](https://github.com/zzzgydi/clash-verge)（clash暂时替代品【老版已停更】）、 |                    Windows、MacOS、Linux                     | ✅       | ✅     | ✅     |      |           |         |        |     2023     |
 |          [clashN](https://github.com/2dust/clashN)           |                           Windows                            | ✅       |       |       |      |           |         |        |     2023     |
-| [Fclash](https://github.com/Fclash/Fclash)（20231102只读，没有Release安装包） |                   Windows、MacOS、Android                    | ✅       | ✅     |       |      |           | ✅       |        |     2023     |
+| Fclash（20231102只读，没有Release安装包） |                   Windows、MacOS、Android                    | ✅       | ✅     |       |      |           | ✅       |        |     2023     |
 | [Clash Nyanpasu](https://github.com/keiko233/clash-nyanpasu) |                    Windows、MacOS、Linux                     | ✅       | ✅     | ✅     |      |           |         |        |     2023     |
 | [clash-for-flutter](https://github.com/mapleafgo/clash-for-flutter) |                    Windows、MacOS、Linux                     | ✅       | ✅     | ✅     |      |           |         |        |     2023     |
-|       [Clashy](https://github.com/SpongeNobody/Clashy)       |                    Windows、MacOS、Ubuntu                    | ✅       | ✅     |       |      |           |         |        |     2022     |
-|     [ClashPro](https://github.com/ClashForIOS/ClashPro)      |                     Windows、MacOS、iOS                      | ✅       | ✅     |       | ✅    |           |         |        |     2023     |
-|       [clashX](https://github.com/yichengchen/clashX)        |                            MacOS                             |         | ✅     |       |      |           |         |        |     2022     |
+|       Clashy（仓库已失效）       |                    Windows、MacOS、Ubuntu                    | ✅       | ✅     |       |      |           |         |        |     2022     |
+|     ClashPro（仓库已失效）      |                     Windows、MacOS、iOS                      | ✅       | ✅     |       | ✅    |           |         |        |     2023     |
+|       clashX（仓库已失效）        |                            MacOS                             |         | ✅     |       |      |           |         |        |     2022     |
 | [ClashDotNetFramework](https://github.com/ClashDotNetFramework/experimental-clash) |                        Windows、Linux                        | ✅       |       | ✅     |      |           |         |        |     2021     |
 | [OpenClash](https://github.com/vernesong/OpenClash/releases) |                                                              |         |       |       |      |           |         | ✅      |     2024     |
 |                                                              |                          V2Ray系列                           |         |       |       |      |           |         |        |              |
 |         [V2RayW](https://github.com/Cenmrev/V2RayW)          |                           Windows                            | ✅       |       |       |      |           |         |        |     2019     |
 |          [V2RayN](https://github.com/2dust/v2rayN)           |                           Windows                            | ✅       |       |       |      |           |         |        |     2022     |
 |         [v2rayNG](https://github.com/2dust/v2rayNG)          |                           Android                            |         |       |       |      |           | ✅       |        |     2022     |
-| [V2Ray-Desktop](https://github.com/Dr-Incognito/V2Ray-Desktop) |                    Windows、MacOS、Linux                     | ✅       | ✅     | ✅     |      |           |         |        |     2022     |
+| V2Ray-Desktop（仓库已失效） |                    Windows、MacOS、Linux                     | ✅       | ✅     | ✅     |      |           |         |        |     2022     |
 |          [V2rayU](https://github.com/yanue/V2rayU)           |                            MacOS                             |         | ✅     |       |      |           |         |        |     2021     |
 |                                                              |                    SS系列（shadowsocks）                     |         |       |       |      |           |         |        |              |
 | [shadowsocks-windows](https://github.com/shadowsocks/shadowsocks-windows/releases) |                           Windows                            | ✅       |       |       |      |           |         |        |     2022     |
@@ -569,7 +568,7 @@ Clash 是一款开源的跨平台代理工具，主要用于帮助用户科学�
 | [ClashMetaForAndroid](https://github.com/MetaCubeX/ClashMetaForAndroid/releases) |                           Android                            |         |       |       |      |           | ✅       |        |     2024     |
 |        [Surfboard](https://manual.getsurfboard.com/)         |                           Android                            |         |       |       |      |           | ✅       |        |     2023     |
 | [Wrap+](https://1.1.1.1/)：Cloudflare 公司开发的，[教程：Warp+ 24PB 无限流量密钥](#cloudflare-warp客户端使用教程) |               Windows、MacOS、Linux、安卓、iOS               | ✅       | ✅     | ✅     | ✅    |           | ✅       |        |     2023     |
-| [openwrt-passwall2](https://github.com/xiaorouji/openwrt-passwall2/releases) |                                                              |         |       |       |      |           |         | ✅      |     2024     |
+| [openwrt-passwall2](https://github.com/Openwrt-Passwall/openwrt-passwall2/releases) |                                                              |         |       |       |      |           |         | ✅      |     2024     |
 |      [helloworld](https://github.com/fw876/helloworld)       |                                                              |         |       |       |      |           |         | ✅      |     2024     |
 
 </details>
@@ -591,16 +590,10 @@ PS：**不保证都可用/多切换试试**，可以使用 [在线订阅转换�
 其他客户端可通过 [在线订阅转换链接 ](#免费机场如何转为小火箭shadowrocket节点)自行转换，喜欢折腾的可以通过 [教程](#其他教程) 自行搭建
 
 
-### 免费VLESS账号
-
-[https://free-ss.site](https://free-ss.site/)
-
 ### SS/SSR 免费节点订阅地址
 
-*   [https://raw.githubusercontent.com/ssrsub/ssr/master/ssrsub](https://raw.githubusercontent.com/ssrsub/ssr/master/ssrsub)
-*   [https://www.liesauer.net/yogurt/subscribe](https://www.liesauer.net/yogurt/subscribe?ACCESS_TOKEN=DAYxR3mMaZAsaqUb)
 *   [免费ssr节点分享](https://freefq.com/free-ssr/)：所有账号、节点或服务器均源自国际互联网
-*   [免费SSR节点分享](https://lncn.org/)（需富强访问）
+*   [free-nodes/v2rayfree 免费订阅](https://raw.githubusercontent.com/free-nodes/v2rayfree/main/sub)：GitHub 上的免费订阅，SS / VLESS / Trojan 混合节点，作为订阅链接导入客户端即可
 
 ### 免费节点GitHub库
 
@@ -631,11 +624,11 @@ PS：最好月付，防止跑路！
 
 [FlyingBird](https://fbinv02.fbaff.cc/auth/register?code=jvQ5)（70+节点，全专线IPLC，不限速，不限设备数量，超稳晚高峰，流媒体全解锁！全节点解锁chatgpt！）
 
-- 备用网址: [FlyingBird](https://fbweb02.flyingbird.la/auth/register?code=jvQ5)
+- 备用网址一: [FlyingBird](https://fbweb03.flyingbird.la/auth/register?code=jvQ5)
 
-- 备用网址: [FlyingBird](https://fbweb02.flyingbird.id/auth/register?code=jvQ5)
+- 备用网址二: [FlyingBird](https://fbweb03.flyingbird.id/auth/register?code=jvQ5)
 
-- 备用网址: [FlyingBird](https://web02.fbcn.pro/auth/register?code=jvQ5)
+- 备用网址三: [FlyingBird](https://www.fbweb.cc/auth/register?code=jvQ5)
 
 套餐：
 
@@ -807,7 +800,7 @@ PS：最好月付，防止跑路！
 <details>
   <summary>Windows-v2rayN使用教程</summary>
 
-1. 在 [付费机场](#付费机场推荐) 已经购买好套餐，下载v2rayN客户端 [点击下载](https://dl.flyingbird.vip/apps/v2rayn_win.zip) 下载后解压并运行 v2rayN.exe
+1. 在 [付费机场](#付费机场推荐) 已经购买好套餐，下载 v2rayN 客户端，解压后运行 v2rayN.exe
 
    ![解压并并运行v2rayN](https://b2.wwkejishe.top/WP-CDN-02/2024/202408211724231884.jpg)
 
@@ -844,7 +837,7 @@ PS：最好月付，防止跑路！
 <details>
   <summary>Windows-Clash使用教程</summary>
 
-1. 在 [付费机场](#付费机场推荐) 已经购买好套餐，下载Clash客户端 [点击下载](https://dl.flyingbird.vip/apps/clash_win.zip) 并解压运行 Clash for Windows.exe
+1. 在 [付费机场](#付费机场推荐) 已经购买好套餐，下载 Clash 客户端，解压后运行 Clash for Windows.exe
 
    ![Clash for Windows](https://b2.wwkejishe.top/WP-CDN-02/2024/202408221724290871.png)
 
@@ -895,7 +888,7 @@ PS：最好月付，防止跑路！
 <details>
   <summary>MacOS-ClashX Pro使用教程</summary>
 
-1. 在 [付费机场](#付费机场推荐) 已经购买好套餐，下载MAC版本ClashX Pro [点击下载](https://dl.flyingbird.vip/apps/clashx_mac.dmg) ，安装并启动
+1. 在 [付费机场](#付费机场推荐) 已经购买好套餐，下载 MAC 版本 ClashX Pro，安装并启动
 
 2. 打开机场官网，点击`一键导入ClashX配置`
 
@@ -932,7 +925,7 @@ PS：最好月付，防止跑路！
 <details>
   <summary>Android安卓-Clash使用教程</summary>
 
-1. 在 [付费机场](#付费机场推荐) 已经购买好套餐，下载安卓Android-Clash [点击下载](https://dl.flyingbird.vip/apps/clash_android.apk) ，安装并启动
+1. 在 [付费机场](#付费机场推荐) 已经购买好套餐，下载安卓 Android-Clash，安装并启动
 
    ![启动 Android Clash](https://b2.wwkejishe.top/WP-CDN-02/2024/202408221724289502.png)
 
@@ -1020,7 +1013,7 @@ Cloudflare WARP 是一种由Cloudflare推出的网络加速和安全服务，旨
 ## 其他教程
 
 - [使用不限流量的cloudflare VPN并且自选IP](https://duangks.com/archives/124/)：需要富强
-- [WARP-Clash-API👍](https://github.com/vvbbnn00/WARP-Clash-API)：该项目可以让你通过订阅的方式使用 Cloudflare WARP+，自动获取流量（[在线服务](https://tofree.zeabur.app/)：支持Clash、Surge、Shadowrocket）
+- [WARP-Clash-API👍](https://github.com/vvbbnn00/WARP-Clash-API)：该项目可以让你通过订阅的方式使用 Cloudflare WARP+，自动获取流量
 - [使用Github Action搭建全自动永久免费获取机场节点/订阅](https://linux.do/t/topic/96234)
 
 ## 机场测速
